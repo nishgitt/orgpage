@@ -8,8 +8,12 @@ A responsive one-page website concept for a fictional community nonprofit that r
 - About and impact highlights
 - How the rescue process works
 - Services
+- Three-slide illustrated story explorer
+- Interactive weekly good-turn checklist with a progress meter
 - Volunteer, partner, and contribution calls to action
 - Contact form
+
+The story artwork is embedded as local SVG markup, so it loads without external image hosting. The story examples are illustrative rather than reports from real program participants.
 
 ## Run locally
 
